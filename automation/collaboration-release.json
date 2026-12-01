@@ -4,8 +4,8 @@
     "card-stories.json": "2a6c550d003549df0b57508f599491aa1f8b5a89cb6adc0ccc209c11e995ca5e",
     "event-stories.json": "530b9a73b53abe1fe703c8ac2c80ce50a33dae82a64f16065a3e3024d2ed7ed7",
     "love-stories.json": "a837a0aba7146b79d5d39b489aba4716af862916ce47b5b8c854fa4eb7c0ae15",
-    "manifest.json": "fd7149c0238a0d215de4960499e0c0494121a8d509b3e49e4d1918d91cf5f658",
-    "text-update.zip": "ce71e9eddc4e5a15016d8f38502d2a4f3f2a0c55c046eac312ae60084401e6ca"
+    "manifest.json": "3f1cb3a48d28b758c92bd7a3d6ec9165fe44d4a2a311b5632614ba2b8c21dd6e",
+    "text-update.zip": "3a59eb7b7518b5947b1d0fecf33791304fe149158f73be03b5c63b0ef6d36f2e"
   },
   "collaboration_baseline": {
     "glossary/names.json": "f947f7be00366472b0a1a5b37f53eb0e4129922bbf3cfd7a40b11af21af5a36e",
@@ -3397,9 +3397,9 @@
     "story/human/card/mei/11/adv_card_mei_11_01.csv": "28b93d57c5036dbef132b988b5212922bfb8604131d7dab898fd68641e581a13",
     "story/human/card/mei/11/adv_card_mei_11_02.csv": "bddd0bf689ee5659ed190a24506be445953b016a94a2df455dccd664985bb44c",
     "story/human/card/mei/11/adv_card_mei_11_03.csv": "6a9c4c67e3315e63ff4d1d0f1dbfaa136adac9eae678af180f1f123ef400b160",
-    "story/human/card/mei/12/adv_card_mei_12_01.csv": "6b425ea3c4a5b720f2f82809e8929a56743947a72c3ec85f7d6cacacc1a7d05a",
-    "story/human/card/mei/12/adv_card_mei_12_02.csv": "537b09eb942ff9b7f0793b5676e780c1b819592406cd9ba3dfd2e2036ea43f5a",
-    "story/human/card/mei/12/adv_card_mei_12_03.csv": "caa0b0d96921e1366d61df87a14bf83a52c4ee158094438da068577d7bd7797e",
+    "story/human/card/mei/12/adv_card_mei_12_01.csv": "67e9d87fed6d9fa9ed6f664b808ac989d9063573bccb682cf5735f3e929ff4de",
+    "story/human/card/mei/12/adv_card_mei_12_02.csv": "826e395a9f8d4dc35df5ebaf24f5902d4ecdb8f4796d8e872823790001bf9ded",
+    "story/human/card/mei/12/adv_card_mei_12_03.csv": "060bcbf476fb7db648855c2a6c4096ccc0df5aaba164df233c124750fe62f411",
     "story/human/card/mei/53/adv_card_mei_53_01.csv": "2460550c418cd01199898e98dc976b3229ac88591d04fa389da04ce375cedd47",
     "story/human/card/mei/53/adv_card_mei_53_02.csv": "445286f7878072cfa06feef86bddd788e833adb33f47b3e6701510690219ad27",
     "story/human/card/mei/53/adv_card_mei_53_03.csv": "c5f5086e8b53db7586fe9bd62b8b331204fb36d87cadfa9339c8f196e1cb71e7",
@@ -3470,9 +3470,9 @@
     "story/reviewed/card/mei/11/adv_card_mei_11_01.csv": "7795559a142ac41c37d287a5ea5710dd3be6f76efa96e1a365b8aeed61598672",
     "story/reviewed/card/mei/11/adv_card_mei_11_02.csv": "f6a5a77b1329cef302a32045761de31c1923c2607e6e4440286bf9ca5d05f994",
     "story/reviewed/card/mei/11/adv_card_mei_11_03.csv": "e8fd1fb65fd811c3b35a89ef25af56578cfdd6064121d100bfac344912f3e7d2",
-    "story/reviewed/card/mei/12/adv_card_mei_12_01.csv": "85ea5d525c7669d932ebf1f4fca59fa5aed6e5e66b4bf2d4d2c30b1167a1d813",
-    "story/reviewed/card/mei/12/adv_card_mei_12_02.csv": "61fb15852202ced9001e0f3ef72fa0db3faf7f816f3b2dec3130b1f8d3ad93ce",
-    "story/reviewed/card/mei/12/adv_card_mei_12_03.csv": "e99b376d29a947e09f29e0d3373b6edf3a2b7395d113ae539826fc5d2e05f978",
+    "story/reviewed/card/mei/12/adv_card_mei_12_01.csv": "f331d0c0e51f80cf46e1c4163c624c2a28a618d7d292c6d58d9d2a21b6fe22df",
+    "story/reviewed/card/mei/12/adv_card_mei_12_02.csv": "56bbb01fc62140dc06740d65c380de4bb8bc58da4a3c617e4aeb9194065228c7",
+    "story/reviewed/card/mei/12/adv_card_mei_12_03.csv": "7fc02c36a51186684c942b8af2d41da766a85577731fe5d506198ebb114efcb8",
     "story/reviewed/card/mei/53/adv_card_mei_53_01.csv": "94deeae8c193054489ed2b1c9f7542e1e2500b9a5388c5d3857424910c14804e",
     "story/reviewed/card/mei/53/adv_card_mei_53_02.csv": "00ed935a1264362447c96639d687fe86a5a2a7254b85ab5fca3321daa9c398bb",
     "story/reviewed/card/mei/53/adv_card_mei_53_03.csv": "78a3bda723daf6ce54ebb65666254393485e66d142dc8f1000126ae097ab1ead",
@@ -3542,9 +3542,9 @@
     "ui/zh-Hans.json": "453d4cd43bfcbf8a27f31219b79bf5abb36637dde682fd807426cd0712ad7816",
     "upstream.json": "896fea3fbe774b214b92e97c980ba02270ff81e026f04fad75ce37086e27eb6a"
   },
-  "content_version": "3d7569d6051051e8",
-  "cutoff": "221955867b65330e1ec1931daf51e9e8418437a3",
-  "main_parent": "57991214a9b8031f10ff16ccdf4fb8b11d18ec91",
+  "content_version": "da7e64d4b5266bd2",
+  "cutoff": "e079b42437041d6dca8c2142d0f2799d84054a13",
+  "main_parent": "127ced5ea5ce9229c6efc13c65984c1de2fb885a",
   "plugin_asset": null,
   "plugin_commit": "3615d772823c22a22450ceb4b91c806587e7b251",
   "plugin_version": "0.8.0",
@@ -3738,9 +3738,9 @@
     "master/zh-Hans/Telephone.json": "b1e8f768579a9ccbeffbf772405e4044e72ee44c9d716bfe61c15fe911fea5ba",
     "master/zh-Hans/Tutorial.json": "8257c48b1522068271d5e1f059dd8df8127a74e3239af0879f7861070c5b5825",
     "master/zh-Hans/Wording.json": "b15809c2859045e2c6060714b42400f6903561763ff585e5a10792e43ecca57d",
-    "notice/source.json": "c496ff574a02744a1b0cf79827cb764cf4a7b022a3a855d6d0111eae1833a08f",
+    "notice/source.json": "5a9a8b7617430b9be745f1d9cd85fafb7c89b0b6477670cd8c397271354ed342",
     "notice/title-resolutions.json": "349413683f39400f82fe1946a95599d38c437e3b2a411bcab9ec7c5e4fb0c5ec",
-    "notice/zh-Hans.json": "4965b8d39826dd9e23b4360ecf8aa449e0c75785d464ad43e61bfbdbc8ae4a4c",
+    "notice/zh-Hans.json": "ab25fedc40680676e21c191aa117045eb1441ee12a96348c313791bc29065fd0",
     "records/adv_card_kan_09_01.json": "a25e2f8abb41cc30afd4d3665e2c5772e447c6ab8c25463c749f4f153e2412f4",
     "records/adv_card_kkr_12_01.json": "09038f46ec1db1359deafd75c503863d89c8ab98db19b965b6fb00c8186205f1",
     "records/adv_card_kkr_12_02.json": "3aeb2794bc769cd963cfb7d89de27e53b8c4361e31d4f933a21bbd3c1c218db3",
@@ -7086,5 +7086,5 @@
     "upstream.json": "c27ab0ae62acff14bd17a0d6a067892678aa55bfd9047b6bc984a4de455dbd04"
   },
   "schema_version": 1,
-  "text_version": "6ad913cd9a260d3c"
+  "text_version": "48d4c495f2048a7c"
 }
