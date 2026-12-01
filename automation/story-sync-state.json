@@ -1,21 +1,5 @@
 {
-  "pending_tasks": {
-    "adv_card_mei_13_01": {
-      "csv_path": "card/mei/13/adv_card_mei_13_01.csv",
-      "source_changed": false,
-      "source_sha256": "ab635725c067c9ee6d21420670f539bef4d1f98bcca766d0644309e78ae5fca5"
-    },
-    "adv_card_mei_13_02": {
-      "csv_path": "card/mei/13/adv_card_mei_13_02.csv",
-      "source_changed": false,
-      "source_sha256": "27465378d9fcb83a0b77c5301477e8bddd595238c5677d931349daab7cf54070"
-    },
-    "adv_card_mei_13_03": {
-      "csv_path": "card/mei/13/adv_card_mei_13_03.csv",
-      "source_changed": false,
-      "source_sha256": "6fbf6697aa497c34df18f2b098128797a8ff44cb0f2870fa4db017b73c0f3b09"
-    }
-  },
+  "pending_tasks": {},
   "resource_revision": 1097,
   "schema_version": 1,
   "scripts": {
