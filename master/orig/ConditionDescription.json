@@ -30419,6 +30419,9 @@
   "cd-manager_level_gte-20-39-ms-w-phase-003-present_add": {
     "description": "マネージャーLv20-39_ms_w-phase003(プレゼント追加)"
   },
+  "cd-manager_level_gte-20-close": {
+    "description": "マネージャーLv20"
+  },
   "cd-manager_level_gte-20-shopclose": {
     "description": "マネージャーLv20"
   },

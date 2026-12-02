@@ -30419,6 +30419,9 @@
   "cd-manager_level_gte-20-39-ms-w-phase-003-present_add": {
     "description": "经纪人Lv20-39_ms_w-phase003(追加礼物)"
   },
+  "cd-manager_level_gte-20-close": {
+    "description": "经纪人Lv20"
+  },
   "cd-manager_level_gte-20-shopclose": {
     "description": "经纪人Lv20"
   },
