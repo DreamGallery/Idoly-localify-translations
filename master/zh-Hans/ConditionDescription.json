@@ -29744,6 +29744,9 @@
   "cd-manager_level_gte-100-109-ms-w-phase-003-close": {
     "description": "经纪人Lv100-109_ms_w-phase003-关闭"
   },
+  "cd-manager_level_gte-100-109-ms-w-phase-003-close-261201": {
+    "description": "经纪人Lv100-109_ms_w-phase003"
+  },
   "cd-manager_level_gte-100-109-ms-w-phase-003-present_add": {
     "description": "经纪人Lv100-109_ms_w-phase003(追加礼物)"
   },
@@ -29819,6 +29822,9 @@
   "cd-manager_level_gte-110-119-ms-w-phase-003-close": {
     "description": "经纪人Lv110-119_ms_w-phase003-关闭"
   },
+  "cd-manager_level_gte-110-119-ms-w-phase-003-close-261201": {
+    "description": "经纪人Lv110-119_ms_w-phase003"
+  },
   "cd-manager_level_gte-110-119-ms-w-phase-003-present_add": {
     "description": "经纪人Lv110-119_ms_w-phase003(追加礼物)"
   },
@@ -29884,6 +29890,9 @@
   },
   "cd-manager_level_gte-120-129-ms-w-phase-003-close": {
     "description": "经纪人Lv120-129_ms_w-phase003-关闭"
+  },
+  "cd-manager_level_gte-120-129-ms-w-phase-003-close-261201": {
+    "description": "经纪人Lv120-129_ms_w-phase003"
   },
   "cd-manager_level_gte-120-129-ms-w-phase-003-present_add": {
     "description": "经纪人Lv120-129_ms_w-phase003(追加礼物)"
@@ -29962,6 +29971,9 @@
   },
   "cd-manager_level_gte-130-139-ms-w-phase-003-close": {
     "description": "经纪人Lv130-139_ms_w-phase003-关闭"
+  },
+  "cd-manager_level_gte-130-139-ms-w-phase-003-close-261201": {
+    "description": "经纪人Lv130-139_ms_w-phase003"
   },
   "cd-manager_level_gte-130-139-ms-w-phase-003-present_add": {
     "description": "经纪人Lv130-139_ms_w-phase003(追加礼物)"
@@ -30065,6 +30077,9 @@
   "cd-manager_level_gte-140-149-ms-w-phase-003-close": {
     "description": "经纪人Lv140-149_ms_w-phase003-关闭"
   },
+  "cd-manager_level_gte-140-149-ms-w-phase-003-close-261201": {
+    "description": "经纪人Lv140-149_ms_w-phase003"
+  },
   "cd-manager_level_gte-140-149-ms-w-phase-003-present_add": {
     "description": "经纪人Lv140-149_ms_w-phase003(追加礼物)"
   },
@@ -30134,6 +30149,9 @@
   "cd-manager_level_gte-150-159-ms-w-phase-003-close": {
     "description": "经纪人Lv150-159_ms_w-phase003-关闭"
   },
+  "cd-manager_level_gte-150-159-ms-w-phase-003-close-261201": {
+    "description": "经纪人Lv150-159_ms_w-phase003"
+  },
   "cd-manager_level_gte-150-159-ms-w-phase-003-present_add": {
     "description": "经纪人Lv150-159_ms_w-phase003(追加礼物)"
   },
@@ -30199,6 +30217,9 @@
   },
   "cd-manager_level_gte-160-ms-w-phase-003-close": {
     "description": "经纪人Lv160_ms_w-phase003-关闭"
+  },
+  "cd-manager_level_gte-160-ms-w-phase-003-close-261201": {
+    "description": "经纪人Lv160_ms_w-phase003"
   },
   "cd-manager_level_gte-160-ms-w-phase-003-present_add": {
     "description": "经纪人Lv160_ms_w-phase003(追加礼物)"
@@ -30854,6 +30875,9 @@
   "cd-manager_level_gte-50-59-ms-w-phase-003-close": {
     "description": "经纪人Lv50-59_ms_w-phase003-关闭"
   },
+  "cd-manager_level_gte-50-59-ms-w-phase-003-close-261201": {
+    "description": "经纪人Lv50-59_ms_w-phase003"
+  },
   "cd-manager_level_gte-50-59-ms-w-phase-003-present_add": {
     "description": "经纪人Lv50-59_ms_w-phase003(追加礼物)"
   },
@@ -30922,6 +30946,9 @@
   },
   "cd-manager_level_gte-60-69-ms-w-phase-003-close": {
     "description": "经纪人Lv60-69_ms_w-phase003-关闭"
+  },
+  "cd-manager_level_gte-60-69-ms-w-phase-003-close-261201": {
+    "description": "经纪人Lv60-69_ms_w-phase003"
   },
   "cd-manager_level_gte-60-69-ms-w-phase-003-present_add": {
     "description": "经纪人Lv60-69_ms_w-phase003(追加礼物)"
@@ -31031,6 +31058,9 @@
   "cd-manager_level_gte-70-79-ms-w-phase-003-close": {
     "description": "经纪人Lv70-79_ms_w-phase003-关闭"
   },
+  "cd-manager_level_gte-70-79-ms-w-phase-003-close-261201": {
+    "description": "经纪人Lv70-79_ms_w-phase003"
+  },
   "cd-manager_level_gte-70-79-ms-w-phase-003-present_add": {
     "description": "经纪人Lv70-79_ms_w-phase003(追加礼物)"
   },
@@ -31102,6 +31132,9 @@
   },
   "cd-manager_level_gte-80-89-ms-w-phase-003-close": {
     "description": "经纪人Lv80-89_ms_w-phase003-关闭"
+  },
+  "cd-manager_level_gte-80-89-ms-w-phase-003-close-261201": {
+    "description": "经纪人Lv80-89_ms_w-phase003"
   },
   "cd-manager_level_gte-80-89-ms-w-phase-003-present_add": {
     "description": "经纪人Lv80-89_ms_w-phase003(追加礼物)"
@@ -31177,6 +31210,9 @@
   },
   "cd-manager_level_gte-90-99-ms-w-phase-003-close": {
     "description": "经纪人Lv90-99_ms_w-phase003-关闭"
+  },
+  "cd-manager_level_gte-90-99-ms-w-phase-003-close-261201": {
+    "description": "经纪人Lv90-99_ms_w-phase003"
   },
   "cd-manager_level_gte-90-99-ms-w-phase-003-present_add": {
     "description": "经纪人Lv90-99_ms_w-phase003(追加礼物)"
