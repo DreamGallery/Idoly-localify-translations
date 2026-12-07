@@ -1,12 +1,12 @@
 {
   "assets": {
     "bond-stories.json": "f3b0c44ecae36c68b21ece4bd98cde20266a0a6dc0703bc382c92ed277191442",
-    "card-stories.json": "7fc7c1b3caeb2b5f92bcf0c95bbd0b692b4a089706f5697dac4e873c54ed441c",
+    "card-stories.json": "a96b3050bbf6608d86924d981b3bdefe90b6f869385d273a83a78f8c670b185a",
     "event-stories.json": "530b9a73b53abe1fe703c8ac2c80ce50a33dae82a64f16065a3e3024d2ed7ed7",
     "love-stories.json": "a837a0aba7146b79d5d39b489aba4716af862916ce47b5b8c854fa4eb7c0ae15",
-    "manifest.json": "74f6ff985e2ecc5ddbc25303f522e9c0ae8122c906c4b5649d31fd0a4ce32ed2",
+    "manifest.json": "e2d15ddf57756a532359d31e95eb2023975b6b071707ee1d8f9cb6aa325be1a1",
     "phone-subtitles.zip": "28ab52b325b853899a1a8849dd1eaba715b6d696690f7d56bd125e6b9211e8c3",
-    "text-update.zip": "8729da9b4d0d92bf5eb6a34be507d8e3fba7d562355c1ddbb7a3f7b08644f540"
+    "text-update.zip": "12a6109c3c94d7be31acbb1dfd0a972fe1105cfdea6712feeb93f751320adb3b"
   },
   "collaboration_baseline": {
     "glossary/names.json": "f947f7be00366472b0a1a5b37f53eb0e4129922bbf3cfd7a40b11af21af5a36e",
@@ -1312,6 +1312,7 @@
     "records/adv_card_mei_13_03.json": "4fb4600bb77212c2954bbe03f8f0b657d7115b570f7bb543b0090c376da53879",
     "records/adv_card_mei_14_01.json": "ffd9379b0617ca6875e327e72201f1ff674dd9cde96f0e852d677045323ff23d",
     "records/adv_card_mei_14_02.json": "05af7a991961a11a420a9efdc9919013a63a900a1f053bf286b492e3fac106bb",
+    "records/adv_card_mei_14_03.json": "6d9133b324be1fdd6e7bb6dc96f2e8107cd05da663e62586d1c693475d4956c8",
     "records/adv_card_mei_53_01.json": "cc3a5b8304b2c4f758f420e5550e676d08bbc8e9a4f3a50e68802656fcd17119",
     "records/adv_card_mei_53_02.json": "7dff9adf1c1444abb8df21ed93e18f9bdc07b722f203433f627c3ff88aec4d6a",
     "records/adv_card_mei_53_03.json": "5dca2424c4780e94f59d51a0fd23856baef1b536ffcfd2e9b4eeace95d46e384",
@@ -4509,6 +4510,7 @@
     "story/human/card/mei/13/adv_card_mei_13_03.csv": "02c6dde0c5c89fd65949872617f4de2b03f9eb35106856521037e61e64279a38",
     "story/human/card/mei/14/adv_card_mei_14_01.csv": "b38eac6fd42f8a81a1f5b02a41b94007db5d5a1662a92bf17f3741f30e42f00b",
     "story/human/card/mei/14/adv_card_mei_14_02.csv": "4cf6cb0f86d1b998e433682413ecac7e4f8c77d630dbc3ba4046c8ba2e0b63e0",
+    "story/human/card/mei/14/adv_card_mei_14_03.csv": "631ea0fdebddaacd6d93bc1b49d4202009e352fde6adebf1a37e4ea5e0cba450",
     "story/human/card/mei/53/adv_card_mei_53_01.csv": "2460550c418cd01199898e98dc976b3229ac88591d04fa389da04ce375cedd47",
     "story/human/card/mei/53/adv_card_mei_53_02.csv": "445286f7878072cfa06feef86bddd788e833adb33f47b3e6701510690219ad27",
     "story/human/card/mei/53/adv_card_mei_53_03.csv": "c5f5086e8b53db7586fe9bd62b8b331204fb36d87cadfa9339c8f196e1cb71e7",
@@ -4587,6 +4589,7 @@
     "story/reviewed/card/mei/13/adv_card_mei_13_03.csv": "720abb58ebe6cb990d341154079b1f191e7705922dea60044aa19edabe2002ba",
     "story/reviewed/card/mei/14/adv_card_mei_14_01.csv": "e8173862337e479d9a3fa884bc0df0e24a5d73f4d4bc09262b8f74c04866ea74",
     "story/reviewed/card/mei/14/adv_card_mei_14_02.csv": "213546d8e55b576ab80d8a089a8362fb32c8a7bd24259a00b91527b947a0a108",
+    "story/reviewed/card/mei/14/adv_card_mei_14_03.csv": "b0aae7e77e3365d21b5c80c9bb5636dd3421674fee850e7b7a970f1cf5d33f51",
     "story/reviewed/card/mei/53/adv_card_mei_53_01.csv": "94deeae8c193054489ed2b1c9f7542e1e2500b9a5388c5d3857424910c14804e",
     "story/reviewed/card/mei/53/adv_card_mei_53_02.csv": "00ed935a1264362447c96639d687fe86a5a2a7254b85ab5fca3321daa9c398bb",
     "story/reviewed/card/mei/53/adv_card_mei_53_03.csv": "78a3bda723daf6ce54ebb65666254393485e66d142dc8f1000126ae097ab1ead",
@@ -4656,9 +4659,9 @@
     "ui/zh-Hans.json": "453d4cd43bfcbf8a27f31219b79bf5abb36637dde682fd807426cd0712ad7816",
     "upstream.json": "896fea3fbe774b214b92e97c980ba02270ff81e026f04fad75ce37086e27eb6a"
   },
-  "content_version": "ccae1fb779a2823c",
-  "cutoff": "89cb70487c2e6a959603f2452d62715f0abfb53d",
-  "main_parent": "5e4e2424a69edaea8e83019c01a7f7630353be7c",
+  "content_version": "a0bcb6137032b4df",
+  "cutoff": "605c35bc12c5fa4ffee9a84c0056569b66cf0925",
+  "main_parent": "7dc5c3c8b4b305aa87170cf0963ccabddb31658b",
   "plugin_asset": null,
   "plugin_commit": "a18a64cf5566fee6836b9fb3030b87eaf60a6829",
   "plugin_version": "0.9.0",
@@ -5968,6 +5971,7 @@
     "records/adv_card_mei_13_03.json": "4fb4600bb77212c2954bbe03f8f0b657d7115b570f7bb543b0090c376da53879",
     "records/adv_card_mei_14_01.json": "ffd9379b0617ca6875e327e72201f1ff674dd9cde96f0e852d677045323ff23d",
     "records/adv_card_mei_14_02.json": "05af7a991961a11a420a9efdc9919013a63a900a1f053bf286b492e3fac106bb",
+    "records/adv_card_mei_14_03.json": "6d9133b324be1fdd6e7bb6dc96f2e8107cd05da663e62586d1c693475d4956c8",
     "records/adv_card_mei_53_01.json": "cc3a5b8304b2c4f758f420e5550e676d08bbc8e9a4f3a50e68802656fcd17119",
     "records/adv_card_mei_53_02.json": "7dff9adf1c1444abb8df21ed93e18f9bdc07b722f203433f627c3ff88aec4d6a",
     "records/adv_card_mei_53_03.json": "5dca2424c4780e94f59d51a0fd23856baef1b536ffcfd2e9b4eeace95d46e384",
@@ -9165,6 +9169,7 @@
     "story/human/card/mei/13/adv_card_mei_13_03.csv": "cf872fbb6e3da170c2ef98700e14464ea88bd2490c09219d5fc0732acffc732a",
     "story/human/card/mei/14/adv_card_mei_14_01.csv": "797cab91caaa6d04cb18c34c29939f088fbe04ad636c03547b91625366921890",
     "story/human/card/mei/14/adv_card_mei_14_02.csv": "66873ea72fbca5d1aa7ae15b67be7eefe8e270ddd446e858cdb8332a4461497b",
+    "story/human/card/mei/14/adv_card_mei_14_03.csv": "a654cf0255fda39707871e0a7204e066a3c4ab2ac0b60b51de3278ef83960da9",
     "story/human/card/mei/53/adv_card_mei_53_01.csv": "2460550c418cd01199898e98dc976b3229ac88591d04fa389da04ce375cedd47",
     "story/human/card/mei/53/adv_card_mei_53_02.csv": "445286f7878072cfa06feef86bddd788e833adb33f47b3e6701510690219ad27",
     "story/human/card/mei/53/adv_card_mei_53_03.csv": "c5f5086e8b53db7586fe9bd62b8b331204fb36d87cadfa9339c8f196e1cb71e7",
@@ -9243,6 +9248,7 @@
     "story/reviewed/card/mei/13/adv_card_mei_13_03.csv": "1b06720c04e1d8afb7e556b24236cd44c2d2b46d945f57f34b455b83dad95039",
     "story/reviewed/card/mei/14/adv_card_mei_14_01.csv": "2f595c2fd0a65f2d7de6ac13c89bc7de291bd04fcd99ffeb8634bf687d8d3db9",
     "story/reviewed/card/mei/14/adv_card_mei_14_02.csv": "511db7d4eaf9b4b2ef2520c15699702cb51d827efb112e5d063f1990059b1f9a",
+    "story/reviewed/card/mei/14/adv_card_mei_14_03.csv": "678b754da09ee622902118b3f413db737e3c4b9b00a1defed3c5edd3728b69b4",
     "story/reviewed/card/mei/53/adv_card_mei_53_01.csv": "94deeae8c193054489ed2b1c9f7542e1e2500b9a5388c5d3857424910c14804e",
     "story/reviewed/card/mei/53/adv_card_mei_53_02.csv": "00ed935a1264362447c96639d687fe86a5a2a7254b85ab5fca3321daa9c398bb",
     "story/reviewed/card/mei/53/adv_card_mei_53_03.csv": "78a3bda723daf6ce54ebb65666254393485e66d142dc8f1000126ae097ab1ead",
@@ -9313,5 +9319,5 @@
     "upstream.json": "47240392ef257c82174a1b5c83189156db95d1489685f0244615a0320478390c"
   },
   "schema_version": 1,
-  "text_version": "5c15403d6a0fb8fc"
+  "text_version": "d0d43afcf72631b7"
 }
