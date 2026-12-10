@@ -1,12 +1,12 @@
 {
   "assets": {
     "bond-stories.json": "f3b0c44ecae36c68b21ece4bd98cde20266a0a6dc0703bc382c92ed277191442",
-    "card-stories.json": "891150eb36e9e4f4c327f2fdd88b507c4641841ee6bfb17274db7c0f2206a9fc",
+    "card-stories.json": "2693b69eed3b8ada11cde8097c76bbd5cf66bf4606cd7e8f367092d8053f95f1",
     "event-stories.json": "530b9a73b53abe1fe703c8ac2c80ce50a33dae82a64f16065a3e3024d2ed7ed7",
     "love-stories.json": "a837a0aba7146b79d5d39b489aba4716af862916ce47b5b8c854fa4eb7c0ae15",
-    "manifest.json": "4dbaf583a9520d46dadef08b3c80d8d74542dd0ccf1f324584cb00f4f6781ef3",
+    "manifest.json": "386c2a6b8a7ac862281203a965e264a58f0acf6d7c8b6368b3d3e5abcaf05a36",
     "phone-subtitles.zip": "28ab52b325b853899a1a8849dd1eaba715b6d696690f7d56bd125e6b9211e8c3",
-    "text-update.zip": "e6fa96b650da5b23963ea3e49591a961245bc0b00e0207e57022f3d74b7df396"
+    "text-update.zip": "a9e3783ce33d7aff064a2687163e05e0b6ef87663c6220ff390e33ceed131110"
   },
   "collaboration_baseline": {
     "glossary/names.json": "f947f7be00366472b0a1a5b37f53eb0e4129922bbf3cfd7a40b11af21af5a36e",
@@ -1344,6 +1344,8 @@
     "records/adv_card_szk_54_02.json": "cfe61bbc5ad6345d43885ef964995e909e391f393cab044a9a4ba700cb955f65",
     "records/adv_card_szk_54_03.json": "293804348af0e79652d82d5f021a54ea7074f6502eb0d9a7a567bcda578ea284",
     "records/adv_card_yu_53_01.json": "9b8d9da7615258a9a434f418533cba9a8b354ee5190157c4463eb0178b68750b",
+    "records/adv_card_yu_53_02.json": "0eb8332eea06ef347eb236265c578c4046f5bce8868c52b99cdb2790f48d71ef",
+    "records/adv_card_yu_53_03.json": "80b2fdfa4bd78a66fa2ca437dad841803b55da9fb65f06acb03916a22ebafa5e",
     "records/adv_love_2505_01_01.json": "833a0c21b365cce3ed9d13262d861e9f0e25ba00825467d469fb89150491372a",
     "records/adv_love_2505_02_01.json": "17531735a287da92413de1d8856f6b554650a61f0d4eb2530ad578439581dd14",
     "records/adv_love_2505_03_01.json": "f922c5388bf777d0f8d333450e34aa72dce6ce2073b50d17e1c451d4e832c661",
@@ -4543,6 +4545,8 @@
     "story/human/card/szk/54/adv_card_szk_54_02.csv": "b02379559e678a5322876ea4c3aa99477d0a4c25f6d94a114e992bf06728efcb",
     "story/human/card/szk/54/adv_card_szk_54_03.csv": "a8b48b9423e5180c9ec1cbd60b75b312b74910516085840411ab1f1c366d6dc2",
     "story/human/card/yu/53/adv_card_yu_53_01.csv": "ee5f80fcdc7bdcfd9e3c738d8f9bef4002b21326207f0f04815551a417c4f236",
+    "story/human/card/yu/53/adv_card_yu_53_02.csv": "0e7d652eae714bb85151848a2e9be2da4b03f8e989df66c0927b6805e9c6ed0e",
+    "story/human/card/yu/53/adv_card_yu_53_03.csv": "72c5c19541f61a824d019f41e906c32ec5cd11e31a54b588cf054f6a0f0c0948",
     "story/human/love/2505/01/adv_love_2505_01_01.csv": "df8ee36fa1eefa7763ba368712434a65f685f2c3c0a57980021024e395ab4ea9",
     "story/human/love/2505/02/adv_love_2505_02_01.csv": "fc5545dcdccfdedc427c204e0725db88328ed871431b79b6fa1b0d4af2e23b48",
     "story/human/love/2505/03/adv_love_2505_03_01.csv": "1eee1b1cdcfd656f9705b877cfd9326b14f718e1ecd23a291947668257cbd20c",
@@ -4623,6 +4627,8 @@
     "story/reviewed/card/szk/54/adv_card_szk_54_02.csv": "5ca32f121362859412a5edbc04878da7924ed25d3263574ff5897c138b2d0fab",
     "story/reviewed/card/szk/54/adv_card_szk_54_03.csv": "c4c4ab638a84933bd8709ead755955d52f2e18873e9b6f29eb64a8e55d74c77b",
     "story/reviewed/card/yu/53/adv_card_yu_53_01.csv": "adbca5cb241778ffd313396baa93055fba24217971184e13017b1dcc650999e8",
+    "story/reviewed/card/yu/53/adv_card_yu_53_02.csv": "89671fa73a999a163797d4880d4a44109f3331c8aedd14d74b9ec97f630c69bf",
+    "story/reviewed/card/yu/53/adv_card_yu_53_03.csv": "8cb0c3cd10aaee5283fd7d1b986d3ac85ba91e7ea4acb34e8f24b4a2ee716c65",
     "story/reviewed/love/2505/01/adv_love_2505_01_01.csv": "05c6096dfbc03d40e11133f2dbc9c0f5250bef08bcbcd286313bd95c4b3f7485",
     "story/reviewed/love/2505/02/adv_love_2505_02_01.csv": "34616a605a612461c641d56fa28755ed63e548212c75f1053d82d05db6452bce",
     "story/reviewed/love/2505/03/adv_love_2505_03_01.csv": "50379b26e82f08d52a7bcad7a32fdda4a7ec85eb9d206b9d786a69fb8fe6e690",
@@ -4662,9 +4668,9 @@
     "ui/zh-Hans.json": "453d4cd43bfcbf8a27f31219b79bf5abb36637dde682fd807426cd0712ad7816",
     "upstream.json": "896fea3fbe774b214b92e97c980ba02270ff81e026f04fad75ce37086e27eb6a"
   },
-  "content_version": "32246058a02c53e9",
-  "cutoff": "d31c6d6167426f9ce3cd49e188011687c6d3314a",
-  "main_parent": "ea83a536aecb621819f9f465cc9df203588435c2",
+  "content_version": "e461c076acb2e854",
+  "cutoff": "301a5c328ef8e06e448e3ac5a965fdfb9aee03bc",
+  "main_parent": "ff26a0608e1eaf8be6dc606bcc473900506e44c5",
   "plugin_asset": null,
   "plugin_commit": "a18a64cf5566fee6836b9fb3030b87eaf60a6829",
   "plugin_version": "0.9.0",
@@ -6006,6 +6012,8 @@
     "records/adv_card_szk_54_02.json": "cfe61bbc5ad6345d43885ef964995e909e391f393cab044a9a4ba700cb955f65",
     "records/adv_card_szk_54_03.json": "293804348af0e79652d82d5f021a54ea7074f6502eb0d9a7a567bcda578ea284",
     "records/adv_card_yu_53_01.json": "9b8d9da7615258a9a434f418533cba9a8b354ee5190157c4463eb0178b68750b",
+    "records/adv_card_yu_53_02.json": "0eb8332eea06ef347eb236265c578c4046f5bce8868c52b99cdb2790f48d71ef",
+    "records/adv_card_yu_53_03.json": "80b2fdfa4bd78a66fa2ca437dad841803b55da9fb65f06acb03916a22ebafa5e",
     "records/adv_love_2505_01_01.json": "833a0c21b365cce3ed9d13262d861e9f0e25ba00825467d469fb89150491372a",
     "records/adv_love_2505_02_01.json": "17531735a287da92413de1d8856f6b554650a61f0d4eb2530ad578439581dd14",
     "records/adv_love_2505_03_01.json": "f922c5388bf777d0f8d333450e34aa72dce6ce2073b50d17e1c451d4e832c661",
@@ -9205,6 +9213,8 @@
     "story/human/card/szk/54/adv_card_szk_54_02.csv": "b02379559e678a5322876ea4c3aa99477d0a4c25f6d94a114e992bf06728efcb",
     "story/human/card/szk/54/adv_card_szk_54_03.csv": "a8b48b9423e5180c9ec1cbd60b75b312b74910516085840411ab1f1c366d6dc2",
     "story/human/card/yu/53/adv_card_yu_53_01.csv": "1029c31c678a68667b5d45905e91442252ff529028c2726365562e13faeb7f7c",
+    "story/human/card/yu/53/adv_card_yu_53_02.csv": "bb93c2c64158bf06f22de8c96db04d0bd43ff8c4cac755f36d8ccabcb399a449",
+    "story/human/card/yu/53/adv_card_yu_53_03.csv": "cec384d2951e07b4daaee26a467c9f02c58f088c10c912374f0042019adf1cad",
     "story/human/love/2505/01/adv_love_2505_01_01.csv": "df8ee36fa1eefa7763ba368712434a65f685f2c3c0a57980021024e395ab4ea9",
     "story/human/love/2505/02/adv_love_2505_02_01.csv": "fc5545dcdccfdedc427c204e0725db88328ed871431b79b6fa1b0d4af2e23b48",
     "story/human/love/2505/03/adv_love_2505_03_01.csv": "1eee1b1cdcfd656f9705b877cfd9326b14f718e1ecd23a291947668257cbd20c",
@@ -9285,6 +9295,8 @@
     "story/reviewed/card/szk/54/adv_card_szk_54_02.csv": "5ca32f121362859412a5edbc04878da7924ed25d3263574ff5897c138b2d0fab",
     "story/reviewed/card/szk/54/adv_card_szk_54_03.csv": "c4c4ab638a84933bd8709ead755955d52f2e18873e9b6f29eb64a8e55d74c77b",
     "story/reviewed/card/yu/53/adv_card_yu_53_01.csv": "a587edd7e48b9c70797987a44dc8253c8e5280f4b0ea1b11771b39f6bc14f79f",
+    "story/reviewed/card/yu/53/adv_card_yu_53_02.csv": "7f8500aeff818a263cad77940ca2659639bf474890fb9f635e1079afc9084ae2",
+    "story/reviewed/card/yu/53/adv_card_yu_53_03.csv": "3cd611a5150e24440c99e489717b4ea6faa74467e38ae4541b5114ee31a01a87",
     "story/reviewed/love/2505/01/adv_love_2505_01_01.csv": "05c6096dfbc03d40e11133f2dbc9c0f5250bef08bcbcd286313bd95c4b3f7485",
     "story/reviewed/love/2505/02/adv_love_2505_02_01.csv": "34616a605a612461c641d56fa28755ed63e548212c75f1053d82d05db6452bce",
     "story/reviewed/love/2505/03/adv_love_2505_03_01.csv": "50379b26e82f08d52a7bcad7a32fdda4a7ec85eb9d206b9d786a69fb8fe6e690",
@@ -9325,5 +9337,5 @@
     "upstream.json": "47240392ef257c82174a1b5c83189156db95d1489685f0244615a0320478390c"
   },
   "schema_version": 1,
-  "text_version": "b27c5dbfbe8e1272"
+  "text_version": "a5baa3b8595d7b5e"
 }
