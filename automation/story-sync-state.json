@@ -1,21 +1,5 @@
 {
-  "pending_tasks": {
-    "adv_card_yu_15_01": {
-      "csv_path": "card/yu/15/adv_card_yu_15_01.csv",
-      "source_changed": false,
-      "source_sha256": "83f28f006d6cfa9a013b4c8714b3a38d45df4fa1f2c25b1017f6c997d43c7a55"
-    },
-    "adv_card_yu_15_02": {
-      "csv_path": "card/yu/15/adv_card_yu_15_02.csv",
-      "source_changed": false,
-      "source_sha256": "29ed5595bb130f39583677ac67d2874b4400a048bcdd031e12c46fbde1fe9191"
-    },
-    "adv_card_yu_15_03": {
-      "csv_path": "card/yu/15/adv_card_yu_15_03.csv",
-      "source_changed": false,
-      "source_sha256": "002aa4c1ea25b658debbaedabf3b3e211e5b9589ab8ea2467e4dcfcbbde0b811"
-    }
-  },
+  "pending_tasks": {},
   "resource_revision": 1097,
   "schema_version": 1,
   "scripts": {
