@@ -98,6 +98,8 @@ Viewer 正式稿优先级为 `story/reviewed`、`story/human`、`story/ai`。人
 
 发布记录保存协作截止提交及附件摘要。截止后的协作编辑留到下一批，不重置协作分支。`main` 同时发生变化时停止并重新核对，不强推。文本包绑定确切的数据提交；发布失败优先从运行器的 `frozen-batches/` 恢复该批附件，保留此目录，避免使用后续编辑重建未完成的批次。输出协议为 schema 2：`manifest.json` 引用固定版本 `text-update.zip`，每个文件及整包都有 SHA-256。电话字幕从本批次的 `phone/` 目录打包为 `phone-subtitles.zip`，由同一清单的 `phone_subtitles` 字段提供下载地址和摘要。
 
+视频字幕在 `collaboration` 分支的 `movie/wide/` 和 `movie/tall-in/` 下校对。每条记录的 `startMs`、`endMs` 为起止毫秒，`original` 是原片日文，`text` 是简中译文。发布时，工作流从本批次快照读取时间轴和译文，与实时剧情、主页对话及消息的原文对照一起打包为 `dialogue-subtitles.zip`。清单的 `dialogue_subtitles` 字段提供下载地址和 SHA-256。
+
 版本 Release 先建 draft，上传完整附件后才公开；构建产物还会检查默认关闭自动采集、无临时诊断资源，以及字体摘要与当前配置相符。失败的 draft 可安全重试，已上传同名附件必须摘要相同，差异会停止。APK 仅在源码仓库中 Gradle `versionName` 对应的 `v版本号` Release 尚未发布时构建，采用持久 release 签名。版本标签指向构建所用的源码提交，附件名为 `idoly-localify-版本号.apk`。
 
 插件和文本附件校验成功后，各仓库直接将对应版本标记为 GitHub Latest。文本版本使用 `text-<内容摘要>` 标签；每个版本只保留一份 Release，下载入口为各仓库的 `/releases/latest`。Patcher 从源码仓库读取确切的插件版本及其 SHA-256。
@@ -110,7 +112,7 @@ manifest 始终指向对应版本的 `text-<内容摘要>/text-update.zip`，避
 
 需要支持 schema 2 ZIP、HTTPS 重定向及 MasterDB 更新的插件版本。文本包只含字典、公告、剧情 TXT 和已验证的 `master-blobs.bin`；源码、构建缓存、账号、日志和签名文件不上传。已发布插件版本缺少对应 APK 时明确停止，不静默跳过。
 
-Latest 标记更新成功后才清理旧文本：默认保留最近 3 个已发布文本版本，并额外保护本轮版本及 GitHub Latest。清理前核对 Latest 的 manifest 指向同一版本；仅删除符合 `text-<16位摘要>` 命名且附件为 manifest、文本 ZIP、可选剧情目录和电话字幕包的 Release 及其对应标签，插件、草稿和其他附件不参与清理。删除中断的标签记录在运行器缓存，下次只续清该记录，标签已改变则停止。`dry_run` 不执行清理。
+Latest 标记更新成功后才清理旧文本：默认保留最近 3 个已发布文本版本，并额外保护本轮版本及 GitHub Latest。清理前核对 Latest 的 manifest 指向同一版本；仅删除符合 `text-<16位摘要>` 命名且附件为 manifest、文本 ZIP、可选剧情目录、电话字幕包和剧情字幕包的 Release 及其对应标签，插件、草稿和其他附件不参与清理。删除中断的标签记录在运行器缓存，下次只续清该记录，标签已改变则停止。`dry_run` 不执行清理。
 
 本地人工运行数据出口：
 

@@ -8,7 +8,7 @@ from pathlib import Path
 def check(root):
     total = 0
     for directory in ('story/ai', 'story/human', 'story/reviewed', 'story/drafts', 'records',
-                      'archive', 'phone',
+                      'archive', 'phone', 'movie',
                       'master', 'notice', 'ui', 'legal', 'glossary', 'story-metadata'):
         base = root / directory
         for path in base.rglob('*'):

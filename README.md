@@ -47,6 +47,7 @@ https://github.com/DreamGallery/Idoly-localify-translations/releases/latest/down
 | `story/ai/` | 现有 AI 剧情译文 CSV，按剧情类别、角色和章节分类 |
 | `story/human/`、`story/reviewed/` | Viewer 完成的人工翻译、校对 CSV |
 | `phone/orig/<角色ID>/`、`phone/zh-Hans/<角色ID>/` | 电话的日文字幕和简中译文。每通电话一份 JSON，以游戏的 `Telephone.AssetId` 命名，每段标注起止毫秒。 |
+| `movie/wide/`、`movie/tall-in/` | 横屏剧情视频和竖屏活动导入视频的字幕。每段视频一份 JSON，按视频资源名命名，包含日文原文、简中译文和起止毫秒。 |
 | `records/` | Viewer 完成轨道、版本与产物路径记录 |
 | `master/orig/` | MasterDB 文本原文，按表、记录和字段保存 |
 | `master/zh-Hans/` | 对应的简体中文译文 |
