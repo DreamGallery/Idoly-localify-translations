@@ -1,0 +1,13 @@
+{
+  "artifacts": {
+    "translation_csv": {
+      "path": "story/human/card/mna/53/adv_card_mna_53_03.csv"
+    }
+  },
+  "file_id": "adv_card_mna_53_03",
+  "schema_version": 1,
+  "translation": {
+    "revision": 1,
+    "state": "完成"
+  }
+}
