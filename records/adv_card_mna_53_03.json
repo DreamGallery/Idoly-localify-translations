@@ -17,12 +17,13 @@
     "timestamp": "2026-12-13T12:46:54Z"
   },
   "proofread": {
-    "revision": 0,
+    "revision": 1,
     "draft_revision": 0,
-    "state": "进行中",
+    "state": "完成",
     "operator_github": "furude627",
     "display_id": "furude627",
-    "timestamp": "2026-12-14T07:19:41Z"
+    "timestamp": "2026-12-14T07:44:54Z",
+    "display_source": "github"
   },
   "artifacts": {
     "translation_csv": {
@@ -31,9 +32,16 @@
       "display_id": "lingjiang710",
       "display_source": "github",
       "timestamp": "2026-12-13T12:46:54Z"
+    },
+    "proofread_csv": {
+      "path": "story/reviewed/card/mna/53/adv_card_mna_53_03.csv",
+      "operator_github": "furude627",
+      "display_id": "furude627",
+      "display_source": "github",
+      "timestamp": "2026-12-14T07:44:54Z"
     }
   },
   "github": {
-    "updated_at": "2026-12-14T07:19:41Z"
+    "updated_at": "2026-12-14T07:44:54Z"
   }
 }
