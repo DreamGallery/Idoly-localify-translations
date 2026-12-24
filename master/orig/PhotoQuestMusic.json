@@ -310,6 +310,27 @@
   "music-mv-025": {
     "arranger": "Q-MHz,齋藤大陽"
   },
+  "music-mv-027": {
+    "arranger": "やしきん",
+    "composer": "やしきん",
+    "description": "星降る軌跡",
+    "name": "星降る軌跡",
+    "singer": "星見プロダクション"
+  },
+  "music-mv-028": {
+    "arranger": "坂和也 & Wicky.Recordings",
+    "composer": "利根川貴之、坂和也",
+    "lyricist": "利根川貴之",
+    "singer": "月のテンペスト"
+  },
+  "music-mv-029": {
+    "arranger": "北川勝利",
+    "composer": "北川勝利",
+    "description": "出会えた奇跡が",
+    "lyricist": "藤村鼓乃美、北川勝利",
+    "name": "出会えた奇跡が",
+    "singer": "サニーピース"
+  },
   "music-sun-001": {
     "arranger": "北川勝利",
     "composer": "北川勝利",

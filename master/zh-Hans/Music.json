@@ -180,6 +180,13 @@
     "lyricist": "利根川貴之",
     "singer": "星见全明星"
   },
+  "music-hsm-019": {
+    "arranger": "やしきん",
+    "composer": "やしきん",
+    "singer": "星见Production",
+    "description": "星降之轨迹",
+    "name": "星降之轨迹"
+  },
   "music-liz-009": {
     "description": "最高优美孤独",
     "name": "最高优美孤独"
@@ -314,6 +321,12 @@
     "lyricist": "利根川貴之",
     "singer": "月光风暴"
   },
+  "music-moon-012": {
+    "arranger": "坂和也 & Wicky.Recordings",
+    "composer": "利根川貴之、坂和也",
+    "lyricist": "利根川貴之",
+    "singer": "月光风暴"
+  },
   "music-mv-001": {
     "description": "那被世人称为“青春”",
     "name": "那被世人称为“青春”",
@@ -415,6 +428,27 @@
   "music-mv-025": {
     "arranger": "Q-MHz,齋藤大陽"
   },
+  "music-mv-027": {
+    "arranger": "やしきん",
+    "composer": "やしきん",
+    "singer": "星见Production",
+    "description": "星降之轨迹",
+    "name": "星降之轨迹"
+  },
+  "music-mv-028": {
+    "arranger": "坂和也 & Wicky.Recordings",
+    "composer": "利根川貴之、坂和也",
+    "lyricist": "利根川貴之",
+    "singer": "月光风暴"
+  },
+  "music-mv-029": {
+    "arranger": "北川勝利",
+    "composer": "北川勝利",
+    "lyricist": "藤村鼓乃美、北川勝利",
+    "singer": "SUNNY PEACE",
+    "description": "相遇的奇迹",
+    "name": "相遇的奇迹"
+  },
   "music-org-001": {
     "arranger": "星見プロダクション",
     "composer": "星見プロダクション",
@@ -506,6 +540,14 @@
     "lyricist": "井上輝彦",
     "name": "鱼之天国（SUNNY PEACE ver.）",
     "singer": "SUNNY PEACE"
+  },
+  "music-sun-010": {
+    "arranger": "北川勝利",
+    "composer": "北川勝利",
+    "lyricist": "藤村鼓乃美、北川勝利",
+    "singer": "SUNNY PEACE",
+    "description": "相遇的奇迹",
+    "name": "相遇的奇迹"
   },
   "music-thrx-001": {
     "arranger": "ハヤシベトモノリ",

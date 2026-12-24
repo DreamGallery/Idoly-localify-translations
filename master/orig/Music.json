@@ -180,6 +180,13 @@
     "lyricist": "利根川貴之",
     "singer": "星見オールスターズ"
   },
+  "music-hsm-019": {
+    "arranger": "やしきん",
+    "composer": "やしきん",
+    "description": "星降る軌跡",
+    "name": "星降る軌跡",
+    "singer": "星見プロダクション"
+  },
   "music-liz-009": {
     "description": "最高優美ロンリネス",
     "name": "最高優美ロンリネス"
@@ -314,6 +321,12 @@
     "lyricist": "利根川貴之",
     "singer": "月のテンペスト"
   },
+  "music-moon-012": {
+    "arranger": "坂和也 & Wicky.Recordings",
+    "composer": "利根川貴之、坂和也",
+    "lyricist": "利根川貴之",
+    "singer": "月のテンペスト"
+  },
   "music-mv-001": {
     "description": "それを人は“青春”と呼んだ",
     "name": "それを人は“青春”と呼んだ",
@@ -415,6 +428,27 @@
   "music-mv-025": {
     "arranger": "Q-MHz,齋藤大陽"
   },
+  "music-mv-027": {
+    "arranger": "やしきん",
+    "composer": "やしきん",
+    "description": "星降る軌跡",
+    "name": "星降る軌跡",
+    "singer": "星見プロダクション"
+  },
+  "music-mv-028": {
+    "arranger": "坂和也 & Wicky.Recordings",
+    "composer": "利根川貴之、坂和也",
+    "lyricist": "利根川貴之",
+    "singer": "月のテンペスト"
+  },
+  "music-mv-029": {
+    "arranger": "北川勝利",
+    "composer": "北川勝利",
+    "description": "出会えた奇跡が",
+    "lyricist": "藤村鼓乃美、北川勝利",
+    "name": "出会えた奇跡が",
+    "singer": "サニーピース"
+  },
   "music-org-001": {
     "arranger": "星見プロダクション",
     "composer": "星見プロダクション",
@@ -505,6 +539,14 @@
     "description": "おさかな天国(サニーピースver.)",
     "lyricist": "井上輝彦",
     "name": "おさかな天国(サニーピースver.)",
+    "singer": "サニーピース"
+  },
+  "music-sun-010": {
+    "arranger": "北川勝利",
+    "composer": "北川勝利",
+    "description": "出会えた奇跡が",
+    "lyricist": "藤村鼓乃美、北川勝利",
+    "name": "出会えた奇跡が",
     "singer": "サニーピース"
   },
   "music-thrx-001": {

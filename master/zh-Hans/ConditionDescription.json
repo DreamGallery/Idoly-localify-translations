@@ -79837,5 +79837,17 @@
   },
   "ms-limited-login-ex-tower-005-sp-26-0503-003-login": {
     "description": "三丽鸥角色联动举办纪念EX塔003对象"
+  },
+  "cd-time-music-hsm-019-26-1224": {
+    "description": "开始：临时2乐曲"
+  },
+  "cd-time-music-hsm-019-26-1224-close": {
+    "description": "期间：临时2乐曲"
+  },
+  "cd-time-music-hsm-019-26-1224-close-shoot": {
+    "description": "开始：临时2乐曲"
+  },
+  "cd-time-music-hsm-019-26-1224-showcase-music": {
+    "description": "开始：临时2乐曲"
   }
 }

@@ -1,15 +1,15 @@
 {
   "game": "IDOLY PRIDE",
   "master": {
-    "master_tag_version": "016c5e08c905899391398af87f13ada36be94a176255febf445d91e8811997a4",
-    "orig_snapshot_sha256": "54dfbdba3df9583a73f1d92d3ab8c55583976389064a0cbf224b802bccce8479",
+    "master_tag_version": "2b5e05dd240ee593572962346972a4334a02b5b1f6c2920371f91792c9b375c8",
+    "orig_snapshot_sha256": "c2d9af61b47eb184874a0b4965f57ddfd22c84dca5392dbc8866dc3dbbc61493",
     "text_tables": 90
   },
   "schema_version": 1,
   "snapshot_hash_format": "SHA-256 over UTF-8 lines sorted by filename: filename + NUL + file SHA-256 + LF",
   "story": {
     "source_repository": "https://github.com/DreamGallery/Hoshimi-Adv",
-    "resource_revision": 1097,
+    "resource_revision": 1102,
     "resource_files": 3515,
     "translated_csv_files": 3115,
     "text_fields": 199494,
