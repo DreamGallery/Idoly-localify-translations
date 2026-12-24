@@ -17,12 +17,12 @@
     "timestamp": "2026-12-13T11:03:30Z"
   },
   "proofread": {
-    "revision": 2,
+    "revision": 3,
     "draft_revision": 0,
     "state": "完成",
     "operator_github": "furude627",
     "display_id": "furude627",
-    "timestamp": "2026-12-24T13:43:57Z",
+    "timestamp": "2026-12-24T13:44:53Z",
     "display_source": "github"
   },
   "artifacts": {
@@ -38,10 +38,10 @@
       "operator_github": "furude627",
       "display_id": "furude627",
       "display_source": "github",
-      "timestamp": "2026-12-24T13:43:57Z"
+      "timestamp": "2026-12-24T13:44:53Z"
     }
   },
   "github": {
-    "updated_at": "2026-12-24T13:43:57Z"
+    "updated_at": "2026-12-24T13:44:53Z"
   }
 }
