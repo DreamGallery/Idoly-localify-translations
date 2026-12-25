@@ -1,6 +1,6 @@
 {
   "pending_tasks": {},
-  "resource_revision": 1097,
+  "resource_revision": 1102,
   "schema_version": 1,
   "scripts": {
     "adv_bond_ai_01_01": {
@@ -12464,6 +12464,6 @@
       "source_sha256": "133b6c40d6c451431b775f40418caa82274a234440feb256dcb7c890f5ed5b11"
     }
   },
-  "source_commit": "000cfc822ae31b75700710a253e133ab52717d7a",
+  "source_commit": "05bb459971812b50bc66530bab2b4564ba08efd1",
   "source_repository": "DreamGallery/Hoshimi-Adv"
 }
