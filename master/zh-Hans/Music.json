@@ -183,9 +183,9 @@
   "music-hsm-019": {
     "arranger": "やしきん",
     "composer": "やしきん",
-    "singer": "星见Production",
     "description": "星降之轨迹",
-    "name": "星降之轨迹"
+    "name": "星降之轨迹",
+    "singer": "星见Production"
   },
   "music-liz-009": {
     "description": "最高优美孤独",
@@ -431,9 +431,9 @@
   "music-mv-027": {
     "arranger": "やしきん",
     "composer": "やしきん",
-    "singer": "星见Production",
     "description": "星降之轨迹",
-    "name": "星降之轨迹"
+    "name": "星降之轨迹",
+    "singer": "星见Production"
   },
   "music-mv-028": {
     "arranger": "坂和也 & Wicky.Recordings",
@@ -444,10 +444,10 @@
   "music-mv-029": {
     "arranger": "北川勝利",
     "composer": "北川勝利",
-    "lyricist": "藤村鼓乃美、北川勝利",
-    "singer": "SUNNY PEACE",
     "description": "相遇的奇迹",
-    "name": "相遇的奇迹"
+    "lyricist": "藤村鼓乃美、北川勝利",
+    "name": "相遇的奇迹",
+    "singer": "SUNNY PEACE"
   },
   "music-org-001": {
     "arranger": "星見プロダクション",
@@ -544,10 +544,10 @@
   "music-sun-010": {
     "arranger": "北川勝利",
     "composer": "北川勝利",
-    "lyricist": "藤村鼓乃美、北川勝利",
-    "singer": "SUNNY PEACE",
     "description": "相遇的奇迹",
-    "name": "相遇的奇迹"
+    "lyricist": "藤村鼓乃美、北川勝利",
+    "name": "相遇的奇迹",
+    "singer": "SUNNY PEACE"
   },
   "music-thrx-001": {
     "arranger": "ハヤシベトモノリ",

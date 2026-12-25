@@ -1574,6 +1574,9 @@
   "cd-birthday_mna-26-1009": {
     "description": "迎来麻奈的生日"
   },
+  "cd-birthday_mna-26-1009-close": {
+    "description": "迎来麻奈的生日"
+  },
   "cd-birthday_ngs-0803": {
     "description": "迎来渚的生日"
   },
@@ -75983,6 +75986,18 @@
   "cd-time-music-hsm-018-26-1115-showcase-music": {
     "description": "开始：Baton of Radiance乐曲"
   },
+  "cd-time-music-hsm-019-26-1224": {
+    "description": "开始：临时2乐曲"
+  },
+  "cd-time-music-hsm-019-26-1224-close": {
+    "description": "期间：临时2乐曲"
+  },
+  "cd-time-music-hsm-019-26-1224-close-shoot": {
+    "description": "开始：临时2乐曲"
+  },
+  "cd-time-music-hsm-019-26-1224-showcase-music": {
+    "description": "开始：临时2乐曲"
+  },
   "cd-time-music-liz-003-23-0927": {
     "description": "开始：GIRI-GIRI borderless world乐曲"
   },
@@ -79837,17 +79852,5 @@
   },
   "ms-limited-login-ex-tower-005-sp-26-0503-003-login": {
     "description": "三丽鸥角色联动举办纪念EX塔003对象"
-  },
-  "cd-time-music-hsm-019-26-1224": {
-    "description": "开始：临时2乐曲"
-  },
-  "cd-time-music-hsm-019-26-1224-close": {
-    "description": "期间：临时2乐曲"
-  },
-  "cd-time-music-hsm-019-26-1224-close-shoot": {
-    "description": "开始：临时2乐曲"
-  },
-  "cd-time-music-hsm-019-26-1224-showcase-music": {
-    "description": "开始：临时2乐曲"
   }
 }

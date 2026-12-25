@@ -1,8 +1,8 @@
 {
   "game": "IDOLY PRIDE",
   "master": {
-    "master_tag_version": "2b5e05dd240ee593572962346972a4334a02b5b1f6c2920371f91792c9b375c8",
-    "orig_snapshot_sha256": "c2d9af61b47eb184874a0b4965f57ddfd22c84dca5392dbc8866dc3dbbc61493",
+    "master_tag_version": "152f4176c66a7d419cdb2f38983d9dda942530110fe5ed7b936e82fe2ab90da9",
+    "orig_snapshot_sha256": "2ac06adf412fbb0014910e8bd0be5eb4cbb502c59896f822d8deec50af2aace9",
     "text_tables": 90
   },
   "schema_version": 1,
