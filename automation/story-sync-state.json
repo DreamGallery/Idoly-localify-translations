@@ -1,21 +1,5 @@
 {
-  "pending_tasks": {
-    "adv_event_2605_01_01": {
-      "csv_path": "event/2605/01/adv_event_2605_01_01.csv",
-      "source_changed": false,
-      "source_sha256": "daad7893b146e124e0083a00f9c17b81e0e3b6559a911fb4ed6c2ae1bec49a37"
-    },
-    "adv_event_2605_01_02": {
-      "csv_path": "event/2605/01/adv_event_2605_01_02.csv",
-      "source_changed": false,
-      "source_sha256": "283096256c447cd421a67f96333a7ba7a9640e2bc159cc316cd9f1d54de2025f"
-    },
-    "adv_event_2605_01_03": {
-      "csv_path": "event/2605/01/adv_event_2605_01_03.csv",
-      "source_changed": false,
-      "source_sha256": "1cd6e922526b315aa23c9f4b91bc08673ae4aea8c791bbc64044205a0bbde7ff"
-    }
-  },
+  "pending_tasks": {},
   "resource_revision": 1102,
   "schema_version": 1,
   "scripts": {
