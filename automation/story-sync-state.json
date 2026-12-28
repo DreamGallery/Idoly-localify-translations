@@ -1,31 +1,5 @@
 {
-  "pending_tasks": {
-    "adv_event_2511_01_01": {
-      "csv_path": "event/2511/01/adv_event_2511_01_01.csv",
-      "source_changed": false,
-      "source_sha256": "d565d3d39954a5c46f79cba5271aa59cb3a41bcdfff39ab98a3fe7b530c0b01c"
-    },
-    "adv_event_2511_01_02": {
-      "csv_path": "event/2511/01/adv_event_2511_01_02.csv",
-      "source_changed": false,
-      "source_sha256": "b302026c59fd4a8690033723e7d2f5f07baf8c1997d9d0c91237c800b5149af8"
-    },
-    "adv_event_2511_01_03": {
-      "csv_path": "event/2511/01/adv_event_2511_01_03.csv",
-      "source_changed": false,
-      "source_sha256": "ac3ce61e8a24a9b132ed44979ce6448a43a422483a04fa2146b3cee7d60f093b"
-    },
-    "adv_event_2511_01_04": {
-      "csv_path": "event/2511/01/adv_event_2511_01_04.csv",
-      "source_changed": false,
-      "source_sha256": "e04fe6425601a885c03b5b55de6517170273608707b59883c3556528ea699c26"
-    },
-    "adv_event_2511_01_05": {
-      "csv_path": "event/2511/01/adv_event_2511_01_05.csv",
-      "source_changed": false,
-      "source_sha256": "ba03fd863416c609a20dc1bfc51780c4ea2a5f4c320646f00aabb58a8cdb2236"
-    }
-  },
+  "pending_tasks": {},
   "resource_revision": 1102,
   "schema_version": 1,
   "scripts": {
