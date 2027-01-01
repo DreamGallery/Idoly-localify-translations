@@ -2,12 +2,12 @@
   "assets": {
     "bond-stories.json": "f3b0c44ecae36c68b21ece4bd98cde20266a0a6dc0703bc382c92ed277191442",
     "card-stories.json": "22c76a605f010117a1901833491848ed2c3eb542b50dad42707b4d7e8a17647f",
-    "dialogue-subtitles.zip": "21478d16c71797bca864634f6ac21167396f630b90d48939bab2875c887e953f",
-    "event-stories.json": "2b7e7e19dbd4a803a1626225766eacfcb9309177dc68bb09f455d09ede4cda6f",
+    "dialogue-subtitles.zip": "d1afb4e55ac3b8d371dc7b8d48e1f457872d1d6e3feaa74ca1c108605f2148d1",
+    "event-stories.json": "75c7a767e61f5ce76d9c827b0806d015484d164b0afb7d4ea60038e6dcbb4e19",
     "love-stories.json": "a837a0aba7146b79d5d39b489aba4716af862916ce47b5b8c854fa4eb7c0ae15",
-    "manifest.json": "9719fbe757687c3341dbb4e40385de8dd73ba2845428d6a12147aaa13aebf911",
+    "manifest.json": "d4af0d63814bb511e1f74d46b3a54dc37b4d8b0c046f248a69cd2699f9dbd9b5",
     "phone-subtitles.zip": "28ab52b325b853899a1a8849dd1eaba715b6d696690f7d56bd125e6b9211e8c3",
-    "text-update.zip": "ef3e5c6a54e16c40b93df28bcfac6e0d9bd3c6faa3df7569b8e436282ac70e7d"
+    "text-update.zip": "b222e4bc72de9c4630c8fce241ee618bdfb98b32414a3a32b6421d1ab276f4de"
   },
   "collaboration_baseline": {
     "glossary/names.json": "f947f7be00366472b0a1a5b37f53eb0e4129922bbf3cfd7a40b11af21af5a36e",
@@ -1391,6 +1391,7 @@
     "records/adv_card_yu_53_02.json": "0eb8332eea06ef347eb236265c578c4046f5bce8868c52b99cdb2790f48d71ef",
     "records/adv_card_yu_53_03.json": "80b2fdfa4bd78a66fa2ca437dad841803b55da9fb65f06acb03916a22ebafa5e",
     "records/adv_event_2511_01_01.json": "52b559d5b3c10c123e76d0bf0cf543ac864ef4a28207104ab179168db58e220b",
+    "records/adv_event_2511_01_02.json": "d635e49ca77ceafd7e402cd99c342f7d7e8dc082f36d96934026eb22a1a96f38",
     "records/adv_event_2604_01_01.json": "6d16746aa18330a75b1f022de5af4ec08169f981cd92e1567489484a45f3e445",
     "records/adv_event_2604_01_02.json": "c453d08cc06c37662ac5758ee15de3e2afa438327bc253aa66eee009e32413db",
     "records/adv_event_2604_01_03.json": "fc2c2a114acfd3312a1814b65a97d7c21ff789c6371c0f651eabac24a6e34aa0",
@@ -4614,6 +4615,7 @@
     "story/human/card/yu/53/adv_card_yu_53_02.csv": "bb93c2c64158bf06f22de8c96db04d0bd43ff8c4cac755f36d8ccabcb399a449",
     "story/human/card/yu/53/adv_card_yu_53_03.csv": "cec384d2951e07b4daaee26a467c9f02c58f088c10c912374f0042019adf1cad",
     "story/human/event/2511/01/adv_event_2511_01_01.csv": "8aca2a0424f025db7a22ea12405272823bd16bad4b428a7d5a399c13e138e725",
+    "story/human/event/2511/01/adv_event_2511_01_02.csv": "0e9a72bc0d296b3d279e802dabd166b93e8cd4e6c5a00e57a55f75764317e78b",
     "story/human/event/2604/01/05/adv_event_2604_01_05_01.csv": "04a283fb17dab311d56b451cb9a99404b556f1f84114badebd217eeb7c30c9a1",
     "story/human/event/2604/01/05/adv_event_2604_01_05_02.csv": "3f6a3f362e4ba35ad4a4df0a1b8c84e96a894d06f25d59b7c38733d11c4c784b",
     "story/human/event/2604/01/adv_event_2604_01_01.csv": "0ca754cfd38e6a159565db70e1657a9081881bbaffa40b1ec6bbf17bf01a5f19",
@@ -4718,6 +4720,7 @@
     "story/reviewed/card/yu/53/adv_card_yu_53_02.csv": "7f8500aeff818a263cad77940ca2659639bf474890fb9f635e1079afc9084ae2",
     "story/reviewed/card/yu/53/adv_card_yu_53_03.csv": "3cd611a5150e24440c99e489717b4ea6faa74467e38ae4541b5114ee31a01a87",
     "story/reviewed/event/2511/01/adv_event_2511_01_01.csv": "74d69c7fc67eb6628ddcc29026e95c00885a4825187bfb2bd6db80c7ea4f8c05",
+    "story/reviewed/event/2511/01/adv_event_2511_01_02.csv": "afbc1235d425c94b108c2bb149c0cd81e896ec15dbc8068ed41dd9d2a8276706",
     "story/reviewed/event/2604/01/05/adv_event_2604_01_05_01.csv": "d2ea6186bc8631c81a8a931c66c437151080120872ac40d5378d5008a5977772",
     "story/reviewed/event/2604/01/05/adv_event_2604_01_05_02.csv": "01d691b8f868a8882aae6eab59db3f3a3cde4a44f42b83624b5ddacb7879dd44",
     "story/reviewed/event/2604/01/adv_event_2604_01_01.csv": "2f241cef87cd2bc27aa030515911402b4e64b6702bba61d334b82e60b77af318",
@@ -4766,9 +4769,9 @@
     "ui/zh-Hans.json": "453d4cd43bfcbf8a27f31219b79bf5abb36637dde682fd807426cd0712ad7816",
     "upstream.json": "39210c4c042af495dee4e2d9f218b613dd6eedc22adfd860a712797eb1338993"
   },
-  "content_version": "ad311670f94150cd",
-  "cutoff": "12a0dd36b945e8664c692096cdad5ab29c0bbb50",
-  "main_parent": "aae7050a15f580b158c0e9fc40da3bbc01f9c1d4",
+  "content_version": "054153466ece79e5",
+  "cutoff": "30a7f381d7bbc19c9e3d9713848aff39364a6299",
+  "main_parent": "851cd2fcc93dc577fe91b722055db991ef8892fe",
   "plugin_asset": null,
   "plugin_commit": "bb0e2e323f086c84cc66629064f9e86b1bf7320a",
   "plugin_version": "0.10.0",
@@ -6156,6 +6159,7 @@
     "records/adv_card_yu_53_02.json": "0eb8332eea06ef347eb236265c578c4046f5bce8868c52b99cdb2790f48d71ef",
     "records/adv_card_yu_53_03.json": "80b2fdfa4bd78a66fa2ca437dad841803b55da9fb65f06acb03916a22ebafa5e",
     "records/adv_event_2511_01_01.json": "52b559d5b3c10c123e76d0bf0cf543ac864ef4a28207104ab179168db58e220b",
+    "records/adv_event_2511_01_02.json": "d635e49ca77ceafd7e402cd99c342f7d7e8dc082f36d96934026eb22a1a96f38",
     "records/adv_event_2604_01_01.json": "6d16746aa18330a75b1f022de5af4ec08169f981cd92e1567489484a45f3e445",
     "records/adv_event_2604_01_02.json": "c453d08cc06c37662ac5758ee15de3e2afa438327bc253aa66eee009e32413db",
     "records/adv_event_2604_01_03.json": "fc2c2a114acfd3312a1814b65a97d7c21ff789c6371c0f651eabac24a6e34aa0",
@@ -9379,6 +9383,7 @@
     "story/human/card/yu/53/adv_card_yu_53_02.csv": "bb93c2c64158bf06f22de8c96db04d0bd43ff8c4cac755f36d8ccabcb399a449",
     "story/human/card/yu/53/adv_card_yu_53_03.csv": "cec384d2951e07b4daaee26a467c9f02c58f088c10c912374f0042019adf1cad",
     "story/human/event/2511/01/adv_event_2511_01_01.csv": "e8272eb51e822736547f6187a0b8e93147f2cfba3878257d6473dee983a17438",
+    "story/human/event/2511/01/adv_event_2511_01_02.csv": "6a1c28f5914fee8b430ad12a28cb38255d5452188bacc03dbb722260f0e688ee",
     "story/human/event/2604/01/05/adv_event_2604_01_05_01.csv": "04a283fb17dab311d56b451cb9a99404b556f1f84114badebd217eeb7c30c9a1",
     "story/human/event/2604/01/05/adv_event_2604_01_05_02.csv": "3f6a3f362e4ba35ad4a4df0a1b8c84e96a894d06f25d59b7c38733d11c4c784b",
     "story/human/event/2604/01/adv_event_2604_01_01.csv": "0ca754cfd38e6a159565db70e1657a9081881bbaffa40b1ec6bbf17bf01a5f19",
@@ -9483,6 +9488,7 @@
     "story/reviewed/card/yu/53/adv_card_yu_53_02.csv": "7f8500aeff818a263cad77940ca2659639bf474890fb9f635e1079afc9084ae2",
     "story/reviewed/card/yu/53/adv_card_yu_53_03.csv": "3cd611a5150e24440c99e489717b4ea6faa74467e38ae4541b5114ee31a01a87",
     "story/reviewed/event/2511/01/adv_event_2511_01_01.csv": "ff50003cad6efc3cbef85e5d52c4e54fa5ff575cf198aee4c0c7668387738c9c",
+    "story/reviewed/event/2511/01/adv_event_2511_01_02.csv": "43e8e0670b2e54f3795cc032e3bff46d5b2368c771289e24b45e2f934f65cf9e",
     "story/reviewed/event/2604/01/05/adv_event_2604_01_05_01.csv": "d2ea6186bc8631c81a8a931c66c437151080120872ac40d5378d5008a5977772",
     "story/reviewed/event/2604/01/05/adv_event_2604_01_05_02.csv": "01d691b8f868a8882aae6eab59db3f3a3cde4a44f42b83624b5ddacb7879dd44",
     "story/reviewed/event/2604/01/adv_event_2604_01_01.csv": "2f241cef87cd2bc27aa030515911402b4e64b6702bba61d334b82e60b77af318",
@@ -9532,5 +9538,5 @@
     "upstream.json": "99849df30cf609f6804f24def9216e1b43a1b8c2ac0f0ed996b0c03b733b774d"
   },
   "schema_version": 1,
-  "text_version": "afa62b9bc320ea5c"
+  "text_version": "14aaa977cebcb060"
 }
